@@ -129,6 +129,20 @@ export function MiniBoyAvatar({ mood = 'wave', size = 48, className = '' }) {
         <circle cx="16" cy="7.5" r="2.2" fill="url(#hand3dR)" />
       </motion.svg>
 
+      {/* Subtle floating voxel cube when building/showcasing */}
+      {(mood === 'focused' || mood === 'excited' || mood === 'wink') && (
+        <motion.div
+          aria-hidden="true"
+          animate={
+            shouldReduceMotion
+              ? undefined
+              : { y: [0, -5, 0], rotate: [0, 8, -6, 0] }
+          }
+          transition={{ duration: 2.4, repeat: Infinity, ease: 'easeInOut' }}
+          className="pointer-events-none absolute -top-1.5 -right-1.5 z-20 h-3.5 w-3.5 rounded-[4px] border border-indigo-300 bg-gradient-to-br from-indigo-400 to-sky-400 shadow-xs"
+        />
+      )}
+
       {/* 3D Cartoon Image Avatar */}
       <motion.div
         key={mood}

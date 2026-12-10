@@ -57,11 +57,10 @@ export default function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-6 lg:px-8">
       <nav
         aria-label="Primary navigation"
-        className={`mx-auto flex max-w-4xl items-center justify-between rounded-2xl px-4 py-2.5 transition-all duration-300 sm:px-5 ${
-          scrolled
-            ? 'minimal-nav'
-            : 'border border-slate-200/80 bg-white/70 backdrop-blur-md'
-        }`}
+        className={`mx-auto flex max-w-4xl items-center justify-between rounded-2xl px-4 py-2.5 transition-all duration-300 sm:px-5 ${scrolled
+          ? 'minimal-nav'
+          : 'border border-slate-200/80 bg-white/70 backdrop-blur-md'
+          }`}
       >
         {/* Brand */}
         <a
@@ -75,7 +74,7 @@ export default function Navbar() {
             className="h-8 w-8 rounded-xl border border-slate-200 object-cover shadow-xs transition-transform duration-300 group-hover:scale-105"
           />
           <span className="font-mono text-xs font-semibold tracking-tight text-slate-800">
-            arun.dev
+            Arun Karthickeyan E
           </span>
         </a>
 
@@ -88,17 +87,16 @@ export default function Navbar() {
                 <a
                   href={`#${link.id}`}
                   onClick={(e) => handleNavClick(e, link.id)}
-                  className={`relative rounded-xl px-3 py-1.5 text-sm font-medium transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 ${
-                    isActive
-                      ? 'text-indigo-700'
-                      : 'text-slate-600 hover:text-slate-900'
-                  }`}
+                  className={`relative rounded-xl px-3 py-1.5 text-sm font-medium transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 ${isActive
+                    ? 'text-indigo-700'
+                    : 'text-slate-600 hover:text-slate-900'
+                    }`}
                 >
                   {isActive && (
                     <motion.span
                       layoutId="activeNavPill"
                       transition={{ type: 'spring', stiffness: 380, damping: 30 }}
-                      className="absolute inset-0 -z-10 rounded-xl border border-indigo-200/80 bg-indigo-50/90"
+                      className="absolute inset-0 -z-10 rounded-xl border border-indigo-200 bg-indigo-50/95 shadow-[inset_0_-2px_0_0_rgba(79,70,229,0.55)]"
                     />
                   )}
                   {link.label}
@@ -152,11 +150,10 @@ export default function Navbar() {
                     <a
                       href={`#${link.id}`}
                       onClick={(e) => handleNavClick(e, link.id)}
-                      className={`block rounded-xl px-3.5 py-2.5 text-sm font-medium transition ${
-                        isActive
-                          ? 'border border-indigo-200 bg-indigo-50 text-indigo-700'
-                          : 'text-slate-600 hover:bg-slate-100/70 hover:text-slate-900'
-                      }`}
+                      className={`block rounded-xl px-3.5 py-2.5 text-sm font-medium transition ${isActive
+                        ? 'border border-indigo-200 bg-indigo-50 text-indigo-700'
+                        : 'text-slate-600 hover:bg-slate-100/70 hover:text-slate-900'
+                        }`}
                     >
                       {link.label}
                     </a>

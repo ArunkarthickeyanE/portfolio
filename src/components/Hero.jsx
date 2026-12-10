@@ -176,27 +176,44 @@ export default function Hero() {
               />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-900/55 via-transparent to-transparent" />
 
-              <div className="absolute right-4 bottom-4 left-4 flex items-center justify-between rounded-2xl border border-white/60 bg-white/90 px-4 py-2.5 backdrop-blur-md">
-                <div>
-                  <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-indigo-600">
-                    B.E. CSE · 2024–2028
-                  </p>
-                  <p className="text-xs font-semibold text-slate-900">
-                    MERN Stack &amp; UI/UX
-                  </p>
+              <div className="absolute right-4 bottom-4 left-4 rounded-2xl border border-white/60 bg-white/92 px-4 py-2.5 backdrop-blur-md">
+                <div className="flex items-center justify-between">
+                  <div>
+                    <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-indigo-600">
+                      B.E. CSE · 2024–2028
+                    </p>
+                    <p className="text-xs font-semibold text-slate-900">
+                      MERN Stack &amp; UI/UX
+                    </p>
+                  </div>
+                  <span className="rounded-lg bg-emerald-50 px-2.5 py-1 font-mono text-[11px] font-semibold text-emerald-700">
+                    CGPA 8.54
+                  </span>
                 </div>
-                <span className="rounded-lg bg-emerald-50 px-2.5 py-1 font-mono text-[11px] font-semibold text-emerald-700">
-                  CGPA 8.54
-                </span>
+                {/* Segmented Minecraft-style XP Progress Bar */}
+                <div className="mt-2 flex items-center gap-1" aria-hidden="true">
+                  {Array.from({ length: 10 }).map((_, idx) => (
+                    <span
+                      key={idx}
+                      className={`h-1.5 flex-1 rounded-[2px] ${
+                        idx < 8
+                          ? 'bg-emerald-500'
+                          : idx === 8
+                            ? 'bg-emerald-300'
+                            : 'bg-slate-200'
+                      }`}
+                    />
+                  ))}
+                </div>
               </div>
             </div>
           </div>
 
-          {/* Floating Cute Boy Showcase Badge */}
+          {/* Floating Cute Boy Showcase Badge + Interactive Voxel Stack */}
           <motion.div
             animate={shouldReduceMotion ? undefined : { y: [0, -7, 0] }}
             transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut' }}
-            className="minimal-card absolute -top-4 -right-2 hidden items-center gap-2 rounded-2xl px-3.5 py-2 sm:flex"
+            className="minimal-card absolute -top-4 -right-2 hidden items-center gap-2.5 rounded-2xl px-3.5 py-2 sm:flex"
           >
             <MiniBoyAvatar mood="laptop" size={32} />
             <div className="text-left">
@@ -204,8 +221,36 @@ export default function Hero() {
                 &lt;builder /&gt;
               </p>
               <p className="text-[11px] font-medium text-slate-700">
-                Shipping real apps
+                Block by block
               </p>
+            </div>
+            {/* Mini assembling voxel cubes */}
+            <div className="ml-1 flex items-end gap-1" aria-hidden="true">
+              {[
+                { color: 'bg-indigo-500', h: 'h-2.5', delay: 0.2 },
+                { color: 'bg-sky-400', h: 'h-3.5', delay: 0.35 },
+                { color: 'bg-emerald-400', h: 'h-2', delay: 0.5 },
+              ].map((cube, idx) => (
+                <motion.span
+                  key={idx}
+                  initial={shouldReduceMotion ? undefined : { y: -12, opacity: 0 }}
+                  animate={
+                    shouldReduceMotion
+                      ? undefined
+                      : { y: [0, -3, 0], opacity: 1 }
+                  }
+                  transition={{
+                    y: {
+                      duration: 2.2,
+                      delay: cube.delay,
+                      repeat: Infinity,
+                      ease: 'easeInOut',
+                    },
+                    opacity: { duration: 0.4, delay: cube.delay },
+                  }}
+                  className={`w-2.5 rounded-[3px] shadow-2xs ${cube.h} ${cube.color}`}
+                />
+              ))}
             </div>
           </motion.div>
         </motion.div>
