@@ -241,19 +241,19 @@ export const PORTFOLIO_DATA = {
         type: 'Certification · 86%',
         title: 'Java Programming — NPTEL',
         issuer: 'NPTEL Certified Course',
-        year: '2025',
+        year: '2026',
       },
       {
         type: 'Certification · 82%',
         title: 'Internet of Things — NPTEL',
         issuer: 'NPTEL Certified Course',
-        year: '2025',
+        year: '2026',
       },
       {
         type: 'Certification',
         title: 'React JS & Data Analytics Essentials',
         issuer: 'Scaler (React JS) · Cisco (Data Analytics Essentials)',
-        year: '2025',
+        year: '2026',
       },
       {
         type: 'Certification & Events',
