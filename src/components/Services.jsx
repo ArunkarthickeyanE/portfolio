@@ -18,42 +18,47 @@ export default function Services() {
         <SectionHeader
           eyebrow="What I Do"
           title="Capabilities tailored for modern digital products."
-          description="From early wireframes and design systems to production full-stack applications."
+          description="From early wireframes and UI/UX design to full-stack MERN and Node.js/MySQL web applications."
+          align="center"
+          mood="sparkle"
+          mascotNote="How I can help"
         />
 
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-3 md:items-start">
           {services.map((service, index) => {
             const Icon = serviceIcons[service.icon] || Layout;
             return (
               <motion.article
                 key={service.title}
-                initial={{ opacity: 0, y: 24 }}
+                initial={{ opacity: 0, y: 22 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.25 }}
                 transition={{
-                  duration: 0.55,
+                  duration: 0.5,
                   delay: index * 0.08,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className="glass-panel-interactive group flex flex-col justify-between rounded-3xl p-7"
+                className={`minimal-card-interactive group flex flex-col justify-between rounded-3xl p-7 ${
+                  index === 1 ? 'md:mt-5' : ''
+                }`}
               >
                 <div>
-                  <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-2xl border border-white/10 bg-gradient-to-br from-indigo-500/20 to-cyan-400/10 text-indigo-300 transition-transform duration-300 group-hover:scale-105 group-hover:text-white">
+                  <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl border border-indigo-100 bg-indigo-50 text-indigo-600 transition-colors duration-300 group-hover:bg-indigo-600 group-hover:text-white">
                     <Icon className="h-5 w-5" />
                   </div>
-                  <h3 className="font-display text-xl font-bold text-white">
+                  <h3 className="font-display text-xl font-bold text-slate-900">
                     {service.title}
                   </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-400">
+                  <p className="mt-3 text-sm leading-relaxed text-slate-600">
                     {service.description}
                   </p>
                 </div>
 
-                <div className="mt-7 flex flex-wrap gap-2 border-t border-white/[0.07] pt-5">
+                <div className="mt-6 flex flex-wrap gap-1.5 border-t border-slate-200/80 pt-5">
                   {service.technologies.map((tech) => (
                     <span
                       key={tech}
-                      className="rounded-lg border border-white/[0.08] bg-white/[0.03] px-2.5 py-1 font-mono text-[11px] text-slate-300"
+                      className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 font-mono text-[11px] text-slate-700"
                     >
                       {tech}
                     </span>

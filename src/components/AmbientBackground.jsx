@@ -6,85 +6,51 @@ export default function AmbientBackground() {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#05060b]"
+      className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#f8f9fc]"
     >
-      {/* Top radial ambient wash */}
+      {/* 60% pale-white canvas with very soft pastel top wash */}
       <div
         className="absolute inset-0"
         style={{
           background:
-            'radial-gradient(ellipse 80% 50% at 50% -10%, rgba(99, 102, 241, 0.14), transparent 70%), radial-gradient(ellipse 60% 45% at 85% 20%, rgba(34, 211, 238, 0.06), transparent 65%)',
+            'radial-gradient(ellipse 75% 45% at 50% -5%, rgba(99, 102, 241, 0.08), transparent 70%), radial-gradient(ellipse 55% 40% at 85% 15%, rgba(56, 189, 248, 0.07), transparent 65%)',
         }}
       />
 
-      {/* Slow-moving subtle light orbs */}
+      {/* Subtle slow-drifting pastel orbs */}
       <motion.div
-        className="absolute -top-36 -left-32 h-[480px] w-[480px] rounded-full bg-indigo-500/[0.08] blur-[120px]"
+        className="absolute -top-36 left-[15%] h-[420px] w-[420px] rounded-full bg-indigo-200/35 blur-[110px]"
         animate={
           shouldReduceMotion
             ? undefined
-            : {
-                x: [0, 36, -18, 0],
-                y: [0, 24, 42, 0],
-              }
+            : { x: [0, 30, -15, 0], y: [0, 20, 32, 0] }
         }
-        transition={{
-          duration: 24,
-          repeat: Infinity,
-          ease: 'easeInOut',
-        }}
+        transition={{ duration: 24, repeat: Infinity, ease: 'easeInOut' }}
       />
 
       <motion.div
-        className="absolute top-[38%] -right-40 h-[440px] w-[440px] rounded-full bg-violet-500/[0.07] blur-[130px]"
+        className="absolute top-[42%] right-[10%] h-[380px] w-[380px] rounded-full bg-sky-200/35 blur-[115px]"
         animate={
           shouldReduceMotion
             ? undefined
-            : {
-                x: [0, -30, 15, 0],
-                y: [0, -28, 20, 0],
-              }
+            : { x: [0, -25, 18, 0], y: [0, -22, 16, 0] }
         }
-        transition={{
-          duration: 28,
-          repeat: Infinity,
-          ease: 'easeInOut',
-        }}
+        transition={{ duration: 28, repeat: Infinity, ease: 'easeInOut' }}
       />
 
-      <motion.div
-        className="absolute -bottom-44 left-[25%] h-[420px] w-[420px] rounded-full bg-cyan-400/[0.05] blur-[130px]"
-        animate={
-          shouldReduceMotion
-            ? undefined
-            : {
-                x: [0, 28, -24, 0],
-                y: [0, -20, 14, 0],
-              }
-        }
-        transition={{
-          duration: 30,
-          repeat: Infinity,
-          ease: 'easeInOut',
-        }}
-      />
-
-      {/* Subtle architectural dot/line grid with radial fade */}
+      {/* Crisp minimal developer dot grid */}
       <div
-        className="absolute inset-0 opacity-[0.18]"
+        className="absolute inset-0 opacity-60"
         style={{
           backgroundImage:
-            'radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px)',
-          backgroundSize: '32px 32px',
+            'radial-gradient(rgba(148, 163, 184, 0.28) 1px, transparent 1px)',
+          backgroundSize: '28px 28px',
           maskImage:
-            'radial-gradient(ellipse 75% 65% at 50% 35%, black 20%, transparent 100%)',
+            'radial-gradient(ellipse 80% 70% at 50% 35%, black 25%, transparent 100%)',
           WebkitMaskImage:
-            'radial-gradient(ellipse 75% 65% at 50% 35%, black 20%, transparent 100%)',
+            'radial-gradient(ellipse 80% 70% at 50% 35%, black 25%, transparent 100%)',
         }}
       />
-
-      {/* Fine film grain */}
-      <div className="bg-grain absolute inset-0" />
     </div>
   );
 }
