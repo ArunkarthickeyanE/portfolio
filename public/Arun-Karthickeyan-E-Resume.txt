@@ -1,0 +1,55 @@
+ARUN KARTHICKEYAN E
+COMPUTER SCIENCE STUDENT | ASPIRING FULL STACK DEVELOPER
+Email: arunkarthickeyaneak@gmail.com
+GitHub: https://github.com/ArunkarthickeyanE
+LinkedIn: https://www.linkedin.com/in/arunkarthickeyan
+
+SUMMARY
+Third-year Computer Science Engineering student with hands-on experience in MERN stack development and a strong foundation in HTML, CSS, JavaScript, React, Node.js, Express.js, and MongoDB. Skilled in creative problem-solving, developing responsive and user-friendly web applications, and collaborating with teams to transform requirements into practical solutions. Combines a software engineering mindset with UI/UX design sensibility to build functional, intuitive, and visually appealing applications. Eager to learn emerging technologies and contribute to innovative software development projects.
+
+SKILLS
+- Programming: C, Java (OOP), Python (Basics)
+- Web: HTML & CSS, JavaScript, React.js, Node.js, Express.js, MongoDB, MySQL, REST APIs
+- Core CS: Data Structures & Algorithms, Problem Solving
+- Tools: Git, GitHub, Responsive Web Design, UI/UX Design, AI
+
+EDUCATION
+- Mahendra Engineering College — B.E. Computer Science and Engineering (2024–2028) — CGPA: 8.54
+- The Vijay Millennium School — Class XII — Score: 76%
+
+INTERNSHIP
+- Full Stack Development (MERN) Virtual Internship — SmartBridge Educational Services (Through MySkillWallet | July 06 – August 06, 2026)
+  * Participated in structured training sessions covering MongoDB, Express.js, React.js, and Node.js.
+  * Gained hands-on experience in frontend development, backend programming, and database management.
+  * Learned to develop REST APIs, implement authentication, and integrate frontend and backend components.
+  * Applied the concepts learned through practical exercises and project-based learning under mentor guidance.
+
+PROJECTS
+1. Online Complaint Registration System (MERN Stack)
+   Repo: https://github.com/ArunkarthickeyanE/OnlineComplainRegisteration
+   Developed an Online Complaint Registration System that enables users to register complaints, track their status, and communicate with support agents through a user-friendly platform. Implemented role-based access, real-time chat, and notifications using the MERN stack (MongoDB, Express.js, React.js, and Node.js), with JWT authentication and REST APIs.
+
+2. SkillSwap Platform
+   Repo: https://github.com/ArunkarthickeyanE/Skill_Swap
+   Developed a SkillSwap Platform that enables users to share their skills, discover learning opportunities, and connect with others through skill exchange requests. Implemented user authentication, skill matching, request management, and notifications using HTML, CSS, JavaScript, Node.js, Express.js, and MySQL.
+
+ACHIEVEMENTS & CERTIFICATIONS
+- Programming in C — Infosys Springboard
+- Basics of Python — Infosys Springboard
+- Data Analytics Essentials — Cisco
+- React JS — Scaler
+- Java Programming — NPTEL (Score: 86%)
+- Internet of Things — NPTEL (Score: 82%)
+
+PARTICIPATION & AWARDS
+- BIT Hackathon 2025 — 2nd Prize at Bannari Amman Institute of Technology, Erode
+- WANO FEST 2026 (UI/UX) — 2nd Prize at Sri Sai Ranganathan College of Engineering, Coimbatore
+- VIZORA '26 (UI/UX) — Participation at Mahendra Engineering College, Namakkal, for user-centered design
+- AI Hackathon — Participation at TCS iON (online)
+
+STRENGTHS
+- Creative problem-solving
+- Quick learner and adaptable
+- Time management and commitment to learning
+- Teamwork and collaboration
+- UI/UX design sensibility

@@ -1,0 +1,20 @@
+YOUR NAME
+Creative Developer & UI/UX Engineer
+Email: hello@yourname.dev | GitHub: github.com/yourusername | LinkedIn: linkedin.com/in/yourusername
+
+SUMMARY
+Creative Developer focused on building meaningful digital products through creativity, modern web technology, and thoughtful design.
+
+SKILLS
+- Frontend: HTML, CSS, JavaScript, React.js, Bootstrap
+- Backend: Node.js, Express.js, REST APIs
+- Database: MySQL, MongoDB
+- Tools & Design: Git, GitHub, Figma, UI/UX Design
+
+EXPERIENCE
+- Frontend Developer Intern | Studio Nova Digital (Jun 2025 - Present)
+- Full-Stack Web Development Intern | Apex Web Solutions (Jan 2025 - May 2025)
+- UI/UX & Web Lead | Campus Developer Guild (Aug 2024 - Dec 2024)
+
+EDUCATION
+- Bachelor of Technology in Computer Science (2022 - 2026)
